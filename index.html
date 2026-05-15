@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NutriSmart — Bientôt disponible en Algérie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --green-dark:  #1B5E20;
+    --green-mid:   #2E7D32;
+    --green-light: #4CAF50;
+    --green-pale:  #E8F5E9;
+    --green-acc:   #A5D6A7;
+    --cream:       #FAFAF7;
+    --text:        #1A1A1A;
+    --text-soft:   #5A5A5A;
+    --text-hint:   #9E9E9E;
+    --white:       #FFFFFF;
+    --red:         #D32F2F;
+    --shadow: 0 4px 32px rgba(27,94,32,0.10);
+  }
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+font-family: ‘DM Sans’, sans-serif;
+background: var(–cream);
+color: var(–text);
+overflow-x: hidden;
+min-height: 100vh;
+}
+
+/* ── Background décoratif */
+body::before {
+content: ‘’;
+position: fixed;
+top: -200px; right: -200px;
+width: 600px; height: 600px;
+border-radius: 50%;
+background: radial-gradient(circle, rgba(165,214,167,0.25) 0%, transparent 70%);
+pointer-events: none;
+z-index: 0;
+}
+body::after {
+content: ‘’;
+position: fixed;
+bottom: -150px; left: -150px;
+width: 500px; height: 500px;
+border-radius: 50%;
+background: radial-gradient(circle, rgba(27,94,32,0.08) 0%, transparent 70%);
+pointer-events: none;
+z-index: 0;
+}
+
+/* ── NAV */
+nav {
+position: fixed; top: 0; left: 0; right: 0;
+z-index: 100;
+display: flex; align-items: center;
+padding: 16px 32px;
+background: rgba(250,250,247,0.85);
+backdrop-filter: blur(16px);
+border-bottom: 1px solid rgba(27,94,32,0.08);
+}
+
+.nav-logo {
+display: flex; align-items: center; gap: 10px;
+text-decoration: none;
+}
+.nav-icon {
+width: 36px; height: 36px;
+background: var(–green-dark);
+border-radius: 10px;
+display: flex; align-items: center; justify-content: center;
+font-size: 18px;
+}
+.nav-name {
+font-family: ‘Playfair Display’, serif;
+font-size: 20px; font-weight: 700;
+color: var(–green-dark);
+}
+.nav-badge {
+margin-left: auto;
+padding: 6px 14px;
+background: var(–green-pale);
+border: 1px solid var(–green-acc);
+border-radius: 20px;
+font-size: 12px; font-weight: 600;
+color: var(–green-dark);
+}
+
+/* ── HERO */
+.hero {
+position: relative; z-index: 1;
+min-height: 100vh;
+display: flex; flex-direction: column;
+align-items: center; justify-content: center;
+padding: 120px 24px 80px;
+text-align: center;
+}
+
+.hero-chip {
+display: inline-flex; align-items: center; gap: 8px;
+padding: 7px 16px;
+background: var(–green-pale);
+border: 1px solid var(–green-acc);
+border-radius: 20px;
+font-size: 12px; font-weight: 600;
+color: var(–green-dark);
+margin-bottom: 28px;
+animation: fadeUp 0.6s ease both;
+}
+.hero-chip span {
+width: 7px; height: 7px;
+background: var(–green-light);
+border-radius: 50%;
+animation: blink 1.6s infinite;
+}
+
+@keyframes blink {
+0%, 100% { opacity: 1; }
+50%       { opacity: 0.3; }
+}
+
+.hero h1 {
+font-family: ‘Playfair Display’, serif;
+font-size: clamp(40px, 7vw, 72px);
+font-weight: 800;
+line-height: 1.1;
+color: var(–text);
+margin-bottom: 20px;
+animation: fadeUp 0.6s 0.1s ease both;
+}
+.hero h1 em {
+font-style: italic;
+color: var(–green-dark);
+}
+
+.hero-sub {
+font-size: clamp(15px, 2.5vw, 18px);
+line-height: 1.65;
+color: var(–text-soft);
+max-width: 560px;
+margin: 0 auto 40px;
+font-weight: 400;
+animation: fadeUp 0.6s 0.2s ease both;
+}
+
+/* ── Formulaire pré-inscription */
+.pre-form {
+display: flex; flex-direction: column;
+gap: 12px; align-items: center;
+width: 100%; max-width: 460px;
+animation: fadeUp 0.6s 0.3s ease both;
+}
+
+.pre-form-row {
+display: flex; gap: 10px; width: 100%;
+}
+
+.pre-form input {
+flex: 1;
+padding: 14px 18px;
+background: var(–white);
+border: 1.5px solid rgba(27,94,32,0.18);
+border-radius: 12px;
+font-family: ‘DM Sans’, sans-serif;
+font-size: 14px;
+color: var(–text);
+outline: none;
+transition: border-color 0.2s;
+}
+.pre-form input:focus {
+border-color: var(–green-mid);
+box-shadow: 0 0 0 3px rgba(46,125,50,0.10);
+}
+.pre-form input::placeholder { color: var(–text-hint); }
+
+.btn-primary {
+padding: 14px 28px;
+background: var(–green-dark);
+color: var(–white);
+border: none; border-radius: 12px;
+font-family: ‘DM Sans’, sans-serif;
+font-size: 15px; font-weight: 600;
+cursor: pointer;
+transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+white-space: nowrap;
+box-shadow: 0 4px 20px rgba(27,94,32,0.22);
+}
+.btn-primary:hover {
+background: var(–green-mid);
+transform: translateY(-1px);
+box-shadow: 0 8px 28px rgba(27,94,32,0.28);
+}
+.btn-primary:active { transform: translateY(0); }
+
+.form-note {
+font-size: 12px;
+color: var(–text-hint);
+text-align: center;
+}
+
+.success-msg {
+display: none;
+padding: 14px 20px;
+background: var(–green-pale);
+border: 1px solid var(–green-acc);
+border-radius: 12px;
+color: var(–green-dark);
+font-size: 14px; font-weight: 500;
+text-align: center;
+width: 100%;
+}
+.success-msg.show { display: block; }
+
+.error-msg {
+display: none;
+color: var(–red);
+font-size: 12px;
+text-align: center;
+}
+.error-msg.show { display: block; }
+
+/* ── Compteur */
+.counter-row {
+display: flex; gap: 32px;
+margin-top: 48px;
+animation: fadeUp 0.6s 0.4s ease both;
+}
+.counter-item { text-align: center; }
+.counter-val {
+font-family: ‘Playfair Display’, serif;
+font-size: 28px; font-weight: 800;
+color: var(–green-dark);
+}
+.counter-label {
+font-size: 12px;
+color: var(–text-hint);
+margin-top: 2px;
+}
+.counter-divider {
+width: 1px;
+background: rgba(27,94,32,0.12);
+}
+
+/* ── SECTION PROBLÈME */
+.section {
+position: relative; z-index: 1;
+padding: 80px 24px;
+max-width: 1000px;
+margin: 0 auto;
+}
+
+.section-label {
+font-size: 11px; font-weight: 700;
+letter-spacing: 1.5px;
+color: var(–green-mid);
+text-transform: uppercase;
+margin-bottom: 14px;
+}
+
+.section h2 {
+font-family: ‘Playfair Display’, serif;
+font-size: clamp(28px, 5vw, 42px);
+font-weight: 800;
+color: var(–text);
+line-height: 1.2;
+margin-bottom: 16px;
+}
+
+.section-sub {
+font-size: 16px;
+color: var(–text-soft);
+line-height: 1.6;
+max-width: 560px;
+margin-bottom: 48px;
+}
+
+/* ── Stats maladies */
+.stats-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+gap: 16px;
+}
+
+.stat-card {
+background: var(–white);
+border: 1px solid rgba(27,94,32,0.10);
+border-radius: 16px;
+padding: 24px;
+box-shadow: var(–shadow);
+transition: transform 0.2s;
+}
+.stat-card:hover { transform: translateY(-3px); }
+
+.stat-val {
+font-family: ‘Playfair Display’, serif;
+font-size: 36px; font-weight: 800;
+color: var(–red);
+line-height: 1;
+}
+.stat-val.green { color: var(–green-dark); }
+
+.stat-label {
+font-size: 13px;
+color: var(–text-soft);
+margin-top: 8px;
+line-height: 1.5;
+}
+.stat-source {
+font-size: 10px;
+color: var(–text-hint);
+margin-top: 10px;
+font-style: italic;
+}
+
+/* ── Features */
+.features-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+gap: 20px;
+}
+
+.feature-card {
+background: var(–white);
+border: 1px solid rgba(27,94,32,0.10);
+border-radius: 20px;
+padding: 28px;
+box-shadow: var(–shadow);
+transition: transform 0.2s, box-shadow 0.2s;
+}
+.feature-card:hover {
+transform: translateY(-4px);
+box-shadow: 0 12px 40px rgba(27,94,32,0.14);
+}
+
+.feature-icon {
+width: 52px; height: 52px;
+border-radius: 14px;
+background: var(–green-pale);
+display: flex; align-items: center; justify-content: center;
+font-size: 26px;
+margin-bottom: 16px;
+}
+
+.feature-title {
+font-size: 16px; font-weight: 700;
+color: var(–text);
+margin-bottom: 8px;
+}
+
+.feature-desc {
+font-size: 13px;
+color: var(–text-soft);
+line-height: 1.6;
+}
+
+/* ── Comparaison */
+.compare-table {
+width: 100%;
+border-collapse: collapse;
+background: var(–white);
+border-radius: 16px;
+overflow: hidden;
+box-shadow: var(–shadow);
+font-size: 14px;
+}
+.compare-table th {
+background: var(–green-dark);
+color: var(–white);
+padding: 14px 20px;
+text-align: left;
+font-weight: 600;
+}
+.compare-table th:first-child {
+border-radius: 0;
+}
+.compare-table td {
+padding: 13px 20px;
+border-bottom: 1px solid var(–green-pale);
+color: var(–text-soft);
+}
+.compare-table tr:last-child td {
+border-bottom: none;
+}
+.compare-table tr:nth-child(even) td {
+background: var(–green-pale);
+}
+.compare-table .check { color: var(–green-mid); font-weight: 700; }
+.compare-table .cross { color: #BDBDBD; }
+.compare-table .nutri { color: var(–green-dark); font-weight: 700; }
+
+/* ── Roadmap */
+.roadmap {
+display: flex; flex-direction: column;
+gap: 0;
+position: relative;
+}
+.roadmap::before {
+content: ‘’;
+position: absolute;
+left: 20px; top: 0; bottom: 0;
+width: 2px;
+background: linear-gradient(to bottom, var(–green-dark), var(–green-acc));
+}
+
+.roadmap-item {
+display: flex; gap: 20px;
+padding: 0 0 32px 0;
+position: relative;
+}
+
+.roadmap-dot {
+width: 42px; height: 42px;
+border-radius: 50%;
+background: var(–green-dark);
+display: flex; align-items: center; justify-content: center;
+font-size: 18px;
+flex-shrink: 0;
+position: relative; z-index: 1;
+box-shadow: 0 0 0 6px var(–cream);
+}
+.roadmap-dot.upcoming {
+background: var(–white);
+border: 2px solid var(–green-acc);
+}
+
+.roadmap-content {
+padding-top: 8px;
+}
+.roadmap-date {
+font-size: 11px; font-weight: 700;
+color: var(–green-mid);
+letter-spacing: 0.5px;
+margin-bottom: 4px;
+}
+.roadmap-title {
+font-size: 16px; font-weight: 700;
+color: var(–text);
+margin-bottom: 4px;
+}
+.roadmap-desc {
+font-size: 13px;
+color: var(–text-soft);
+line-height: 1.5;
+}
+
+/* ── CTA final */
+.cta-section {
+position: relative; z-index: 1;
+background: var(–green-dark);
+padding: 80px 24px;
+text-align: center;
+margin-top: 40px;
+}
+
+.cta-section h2 {
+font-family: ‘Playfair Display’, serif;
+font-size: clamp(28px, 5vw, 48px);
+font-weight: 800;
+color: var(–white);
+margin-bottom: 12px;
+}
+.cta-section p {
+font-size: 16px;
+color: rgba(255,255,255,0.65);
+margin-bottom: 36px;
+}
+
+.cta-form {
+display: flex; gap: 10px;
+justify-content: center;
+max-width: 420px;
+margin: 0 auto 12px;
+flex-wrap: wrap;
+}
+.cta-form input {
+flex: 1; min-width: 220px;
+padding: 14px 18px;
+background: rgba(255,255,255,0.12);
+border: 1.5px solid rgba(255,255,255,0.25);
+border-radius: 12px;
+color: var(–white);
+font-family: ‘DM Sans’, sans-serif;
+font-size: 14px;
+outline: none;
+transition: border-color 0.2s;
+}
+.cta-form input::placeholder { color: rgba(255,255,255,0.45); }
+.cta-form input:focus {
+border-color: rgba(255,255,255,0.60);
+}
+.btn-white {
+padding: 14px 24px;
+background: var(–white);
+color: var(–green-dark);
+border: none; border-radius: 12px;
+font-family: ‘DM Sans’, sans-serif;
+font-size: 15px; font-weight: 700;
+cursor: pointer;
+transition: transform 0.15s, box-shadow 0.2s;
+box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+.btn-white:hover {
+transform: translateY(-1px);
+box-shadow: 0 8px 28px rgba(0,0,0,0.20);
+}
+.cta-note {
+font-size: 12px;
+color: rgba(255,255,255,0.40);
+}
+
+/* ── Footer */
+footer {
+position: relative; z-index: 1;
+background: var(–text);
+color: rgba(255,255,255,0.50);
+padding: 32px 24px;
+text-align: center;
+font-size: 13px;
+}
+footer strong { color: rgba(255,255,255,0.80); }
+
+/* ── Divider */
+.divider {
+height: 1px;
+background: linear-gradient(to right, transparent, rgba(27,94,32,0.15), transparent);
+margin: 0 auto;
+max-width: 800px;
+}
+
+/* ── Animations */
+@keyframes fadeUp {
+from { opacity: 0; transform: translateY(20px); }
+to   { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+opacity: 0;
+transform: translateY(24px);
+transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.fade-in.visible {
+opacity: 1;
+transform: translateY(0);
+}
+
+/* ── Responsive */
+@media (max-width: 600px) {
+nav { padding: 14px 20px; }
+.pre-form-row { flex-direction: column; }
+.counter-row { gap: 20px; }
+.cta-form { flex-direction: column; }
+.cta-form input { min-width: unset; }
+.compare-table { font-size: 12px; }
+.compare-table th,
+.compare-table td { padding: 10px 12px; }
+}
+</style>
+
+</head>
+<body>
+
+<!-- NAV -->
+
+<nav>
+  <a class="nav-logo" href="#">
+    <div class="nav-icon">🥗</div>
+    <span class="nav-name">NutriSmart</span>
+  </a>
+  <div class="nav-badge">🚀 Bientôt disponible</div>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+  <div class="hero-chip">
+    <span></span>
+    Lancement prévu — Algérie 2026
+  </div>
+
+  <h1>
+    Votre santé,<br>
+    <em>analysée par l'IA</em><br>
+    en 30 secondes
+  </h1>
+
+  <p class="hero-sub">
+    NutriSmart analyse vos données biologiques (glycémie, IMC, tension)
+    et génère un plan nutrition et sport personnalisé, adapté aux aliments
+    locaux algériens. Soyez parmi les premiers à l'essayer.
+  </p>
+
+  <div class="pre-form" id="heroForm">
+    <div class="pre-form-row">
+      <input type="email" id="heroEmail"
+             placeholder="votre@email.com"
+             autocomplete="email">
+      <button class="btn-primary"
+              onclick="inscrire('heroEmail','heroSuccess','heroError')">
+        Me notifier →
+      </button>
+    </div>
+    <p class="form-note">
+      Gratuit · Aucune carte bancaire · Inscription annulable à tout moment
+    </p>
+    <div class="success-msg" id="heroSuccess">
+      ✅ Vous êtes sur la liste d'attente ! Nous vous contacterons en priorité au lancement.
+    </div>
+    <div class="error-msg" id="heroError">
+      Veuillez entrer une adresse email valide.
+    </div>
+  </div>
+
+  <div class="counter-row">
+    <div class="counter-item">
+      <div class="counter-val" id="cnt1">0</div>
+      <div class="counter-label">inscrits<br>en attente</div>
+    </div>
+    <div class="counter-divider"></div>
+    <div class="counter-item">
+      <div class="counter-val">21</div>
+      <div class="counter-label">écrans<br>développés</div>
+    </div>
+    <div class="counter-divider"></div>
+    <div class="counter-item">
+      <div class="counter-val">6</div>
+      <div class="counter-label">étapes<br>d'analyse</div>
+    </div>
+    <div class="counter-divider"></div>
+    <div class="counter-item">
+      <div class="counter-val">5</div>
+      <div class="counter-label">axes de<br>revenus</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- PROBLÈME -->
+
+<section class="section fade-in">
+  <div class="section-label">Le problème qu'on résout</div>
+  <h2>Des millions d'Algériens sans outil<br>de santé préventive adapté</h2>
+  <p class="section-sub">
+    Les maladies chroniques liées à l'alimentation sont en forte progression
+    en Algérie. Aucune application locale ne propose de conseils adaptés
+    aux données biologiques individuelles ni à la cuisine algérienne.
+  </p>
+
+  <div class="stats-grid">
+    <div class="stat-card fade-in">
+      <div class="stat-val">4.3M</div>
+      <div class="stat-label">Algériens diabétiques — dont beaucoup ne le savent pas encore</div>
+      <div class="stat-source">Source : Fédération Internationale du Diabète (FID), 2021</div>
+    </div>
+    <div class="stat-card fade-in">
+      <div class="stat-val">30%</div>
+      <div class="stat-label">Des adultes algériens souffrent d'hypertension artérielle</div>
+      <div class="stat-source">Source : Ministère de la Santé Algérien</div>
+    </div>
+    <div class="stat-card fade-in">
+      <div class="stat-val">60%</div>
+      <div class="stat-label">De la population adulte est en surpoids ou obèse</div>
+      <div class="stat-source">Source : OMS, rapport MNT Algérie</div>
+    </div>
+    <div class="stat-card fade-in">
+      <div class="stat-val green">0</div>
+      <div class="stat-label">Application locale combinant IA + biomédical + cuisine algérienne</div>
+      <div class="stat-source">Avantage First Mover — NutriSmart</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- FEATURES -->
+
+<section class="section fade-in">
+  <div class="section-label">Ce que fait NutriSmart</div>
+  <h2>Une application pensée<br>pour le contexte algérien</h2>
+  <p class="section-sub">
+    Pas de quinoa, pas de saumon. Des aliments locaux — chorba, lentilles,
+    sardines, dattes, couscous — adaptés à votre profil médical réel.
+  </p>
+
+  <div class="features-grid">
+    <div class="feature-card fade-in">
+      <div class="feature-icon">🧠</div>
+      <div class="feature-title">Analyse IA personnalisée</div>
+      <div class="feature-desc">
+        Saisissez vos données biologiques (glycémie, tension, cholestérol).
+        L'IA génère votre score de santé sur 100 avec alertes médicales
+        adaptées à votre profil en moins de 5 secondes.
+      </div>
+    </div>
+    <div class="feature-card fade-in">
+      <div class="feature-icon">🥗</div>
+      <div class="feature-title">Menu adapté à vos pathologies</div>
+      <div class="feature-desc">
+        Menus journaliers complets différents selon que vous êtes diabétique,
+        hypertendu, sans lactose ou végétarien. Aliments 100% locaux
+        disponibles dans vos marchés.
+      </div>
+    </div>
+    <div class="feature-card fade-in">
+      <div class="feature-icon">🏃</div>
+      <div class="feature-title">Plan sportif 7 jours</div>
+      <div class="feature-desc">
+        Programme d'activité physique progressif adapté à votre niveau —
+        sédentaire, modéré ou actif. Jours de repos inclus.
+        Adapté si vous avez des problèmes cardiaques ou d'obésité.
+      </div>
+    </div>
+    <div class="feature-card fade-in">
+      <div class="feature-icon">⚠️</div>
+      <div class="feature-title">Alertes maladies chroniques</div>
+      <div class="feature-desc">
+        Détection précoce des risques de diabète, hypertension et obésité
+        à partir de vos données biologiques réelles. Agir avant
+        qu'il soit trop tard.
+      </div>
+    </div>
+    <div class="feature-card fade-in">
+      <div class="feature-icon">🏥</div>
+      <div class="feature-title">Espace médecin & nutritionniste</div>
+      <div class="feature-desc">
+        Les médecins génèrent un code cabinet unique (DOC-XXXX-ALG) pour
+        suivre leurs patients entre consultations. Les nutritionnistes
+        proposent des séances via l'application.
+      </div>
+    </div>
+    <div class="feature-card fade-in">
+      <div class="feature-icon">📄</div>
+      <div class="feature-title">Export PDF médical complet</div>
+      <div class="feature-desc">
+        Générez et partagez un rapport de santé complet avec votre médecin —
+        score, IMC, glycémie, tension, menus recommandés,
+        plan sportif et alertes.
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- COMPARAISON -->
+
+<section class="section fade-in">
+  <div class="section-label">Pourquoi NutriSmart</div>
+  <h2>Ce qu'aucune autre app<br>ne propose en Algérie</h2>
+  <p class="section-sub">
+    MyFitnessPal et Yazio ne connaissent pas la chorba. NutriSmart, si.
+  </p>
+
+  <table class="compare-table">
+    <thead>
+      <tr>
+        <th>Fonctionnalité</th>
+        <th>MyFitnessPal</th>
+        <th>Yazio</th>
+        <th>NutriSmart</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Données biologiques réelles</td>
+        <td class="cross">✗</td>
+        <td class="cross">✗</td>
+        <td class="nutri check">✓</td>
+      </tr>
+      <tr>
+        <td>Adapté cuisine algérienne</td>
+        <td class="cross">✗</td>
+        <td class="cross">✗</td>
+        <td class="nutri check">✓</td>
+      </tr>
+      <tr>
+        <td>Détection maladies chroniques</td>
+        <td class="cross">✗</td>
+        <td class="cross">✗</td>
+        <td class="nutri check">✓</td>
+      </tr>
+      <tr>
+        <td>IA générative personnalisée</td>
+        <td style="color:#9E9E9E">Partiel</td>
+        <td style="color:#9E9E9E">Partiel</td>
+        <td class="nutri check">✓ API Claude</td>
+      </tr>
+      <tr>
+        <td>Espace médecin intégré</td>
+        <td class="cross">✗</td>
+        <td class="cross">✗</td>
+        <td class="nutri check">✓</td>
+      </tr>
+      <tr>
+        <td>Module entreprise B2B</td>
+        <td class="cross">✗</td>
+        <td class="cross">✗</td>
+        <td class="nutri check">✓</td>
+      </tr>
+      <tr>
+        <td>Tarif adapté (DA)</td>
+        <td class="cross">✗</td>
+        <td class="cross">✗</td>
+        <td class="nutri check">✓ 400 DA/mois</td>
+      </tr>
+      <tr>
+        <td>Export PDF médical</td>
+        <td class="cross">✗</td>
+        <td class="cross">✗</td>
+        <td class="nutri check">✓</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<div class="divider"></div>
+
+<!-- ROADMAP -->
+
+<section class="section fade-in">
+  <div class="section-label">Calendrier</div>
+  <h2>La route vers le lancement</h2>
+  <p class="section-sub">
+    NutriSmart est en cours de finalisation. Voici les étapes à venir.
+  </p>
+
+  <div class="roadmap">
+    <div class="roadmap-item">
+      <div class="roadmap-dot">✅</div>
+      <div class="roadmap-content">
+        <div class="roadmap-date">MAI 2026 — MAINTENANT</div>
+        <div class="roadmap-title">Finalisation & Soutenance académique</div>
+        <div class="roadmap-desc">
+          Application Flutter 21 écrans complète. Intégration Firebase Auth
+          et Firestore. Système de recommandations IA opérationnel.
+          Dossier label Startup universitaire déposé.
+        </div>
+      </div>
+    </div>
+    <div class="roadmap-item">
+      <div class="roadmap-dot upcoming">🚀</div>
+      <div class="roadmap-content">
+        <div class="roadmap-date">T3 2026</div>
+        <div class="roadmap-title">Bêta fermée — 500 utilisateurs pilotes</div>
+        <div class="roadmap-desc">
+          Lancement bêta à Béchar et wilayas environnantes. Tests terrain
+          avec des utilisateurs réels. Collecte de retours et ajustements.
+        </div>
+      </div>
+    </div>
+    <div class="roadmap-item">
+      <div class="roadmap-dot upcoming">💳</div>
+      <div class="roadmap-content">
+        <div class="roadmap-date">T4 2026</div>
+        <div class="roadmap-title">Publication Google Play Store</div>
+        <div class="roadmap-desc">
+          Intégration paiement CIB/Edahabia via Satim. Publication officielle
+          sur le Google Play Store. Début des abonnements Premium.
+        </div>
+      </div>
+    </div>
+    <div class="roadmap-item">
+      <div class="roadmap-dot upcoming">🏢</div>
+      <div class="roadmap-content">
+        <div class="roadmap-date">2027</div>
+        <div class="roadmap-title">Premiers contrats B2B & Partenariats</div>
+        <div class="roadmap-desc">
+          Premier contrat entreprise B2B. Partenariats CNAS et laboratoires
+          d'analyses médicales. Intégration résultats biologiques automatique.
+        </div>
+      </div>
+    </div>
+    <div class="roadmap-item">
+      <div class="roadmap-dot upcoming">🌍</div>
+      <div class="roadmap-content">
+        <div class="roadmap-date">2028</div>
+        <div class="roadmap-title">Expansion Maghreb</div>
+        <div class="roadmap-desc">
+          Déploiement en Tunisie, Maroc et Mali. Adaptation aux cuisines
+          locales de chaque pays. Objectif 10 000 utilisateurs actifs.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+
+<section class="cta-section fade-in">
+  <h2>Rejoignez la liste d'attente</h2>
+  <p>
+    Soyez parmi les premiers à accéder à NutriSmart au lancement.
+    Aucun engagement, aucune carte bancaire.
+  </p>
+
+  <div class="cta-form">
+    <input type="email" id="ctaEmail"
+           placeholder="votre@email.com">
+    <button class="btn-white"
+            onclick="inscrire('ctaEmail','ctaSuccess','ctaError')">
+      Je veux être notifié
+    </button>
+  </div>
+  <div class="success-msg" id="ctaSuccess"
+       style="max-width:420px;margin:12px auto 0;">
+    ✅ Inscription confirmée ! À très bientôt.
+  </div>
+  <div class="error-msg" id="ctaError"
+       style="color:rgba(255,255,255,0.70);margin-top:8px;">
+    Veuillez entrer une adresse email valide.
+  </div>
+  <p class="cta-note" style="margin-top:16px;">
+    Vos données ne seront jamais partagées avec des tiers.
+  </p>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+  <strong>NutriSmart</strong> · Application mobile santé préventive ·
+  Université Tahri Mohamed de Béchar · Algérie 2026<br>
+  <span style="margin-top:8px;display:block;">
+    Projet académique — Dossier Label Startup Universitaire (AM 1275)
+  </span>
+</footer>
+
+<script>
+// ── Compteur animé
+function animateCount(id, target, duration) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  let start = 0;
+  const step = target / (duration / 16);
+  const timer = setInterval(() => {
+    start = Math.min(start + step, target);
+    el.textContent = Math.floor(start);
+    if (start >= target) clearInterval(timer);
+  }, 16);
+}
+
+// ── Inscrits simulés (localStorage pour persister dans la session)
+function getInscrits() {
+  return parseInt(localStorage.getItem('ns_inscrits') || '0');
+}
+function addInscrit() {
+  const n = getInscrits() + 1;
+  localStorage.setItem('ns_inscrits', n);
+  return n;
+}
+
+// Afficher le compteur initial
+window.addEventListener('load', () => {
+  const n = getInscrits();
+  animateCount('cnt1', n, 800);
+});
+
+// ── Formulaire pré-inscription
+function inscrire(inputId, successId, errorId) {
+  const email = document.getElementById(inputId).value.trim();
+  const successEl = document.getElementById(successId);
+  const errorEl   = document.getElementById(errorId);
+
+  // Reset
+  successEl.classList.remove('show');
+  errorEl.classList.remove('show');
+
+  // Validation simple
+  const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  if (!re.test(email)) {
+    errorEl.classList.add('show');
+    return;
+  }
+
+  // Sauvegarder (localStorage pour démo)
+  const inscrits = JSON.parse(
+      localStorage.getItem('ns_emails') || '[]');
+  if (!inscrits.includes(email)) {
+    inscrits.push(email);
+    localStorage.setItem('ns_emails',
+        JSON.stringify(inscrits));
+    const n = addInscrit();
+    // Mettre à jour le compteur
+    document.getElementById('cnt1').textContent = n;
+  }
+
+  // Succès
+  document.getElementById(inputId).value = '';
+  successEl.classList.add('show');
+}
+
+// ── Scroll animations
+const observer = new IntersectionObserver(
+  (entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+      }
+    });
+  },
+  { threshold: 0.12 }
+);
+document.querySelectorAll('.fade-in')
+    .forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
